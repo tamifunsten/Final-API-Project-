@@ -1,7 +1,7 @@
 
 const searchInputEl = document.querySelector('.search__bar--input')
-  const searchFormEl = document.querySelector('.search-form') || document.querySelector('.search__form')
-  const titleListEl = document.querySelector('.title__list')
+const searchFormEl = document.querySelector('.search-form') || document.querySelector('.search__form')
+const titleListEl = document.querySelector('.title__list')
 
    
 
