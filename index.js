@@ -18,7 +18,7 @@ function renderLoading(isLoading) {
 
 
 async function fetchTitles(query) {
-    const response = await fetch(`https://www.omdbapi.com/?i=tt3896198&apikey=1e139a71&s=${encodeURIComponent(query)}`)
+    const response = await fetch(`https://www.omdbapi.com/?apikey=1e139a71&s=${encodeURIComponent(query)}`)
   const data = await response.json()
    console.log('API Response:', data)
     return data
